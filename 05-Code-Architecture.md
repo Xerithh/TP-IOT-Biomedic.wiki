@@ -1,13 +1,9 @@
 # 5. Explications Clés du Code Arduino (Code Architecture)
-
-> [!NOTE]
-> Cette section se concentre exclusivement sur les modules d'ingénierie logicielle critiques du fichier [`hometrainer_dino_final.ino`](../hometrainer_dino_final.ino). Le code source complet et commenté est joint au dépôt.
-
 ---
 
-## ⏱️ 1. Ordonnancement Non-Bloquant & Gestion du Temps (`millis()`)
+## Ordonnancement Non-Bloquant & Gestion du Temps (`millis()`)
 
-Pour garantir la réactivité instantanée du système, la fluidité des animations graphiques et la précision de l'échantillonnage biomédical, **aucun appel bloquant `delay()` n'est utilisé dans la boucle principale `loop()`**.
+Pour garantir la réactivité instantanée du système, la fluidité des animations graphiques et la précision de l'échantillonnage biomédical, **aucun appel bloquant `delay()` n'est utilisé dans la boucle principale**.
 
 L'ensemble des tâches est cadencé par des temporisateurs différentiels asynchrones :
 * **Acquisition PPG Cardiaque** : 20 ms (50 Hz).
