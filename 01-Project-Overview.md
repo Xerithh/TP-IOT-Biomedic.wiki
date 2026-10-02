@@ -9,6 +9,12 @@ Ce projet propose une solution **IoT intégrée de bout en bout** associant :
 2. Une passerelle de télémétrie s'appuyant sur le protocole de messagerie léger **MQTT**.
 3. Une plateforme de centralisation et de supervision **Node-RED Dashboard 2.0** permettant au praticien de suivre l'effort, d'ajuster les seuils de tolérance et de déclencher des alertes ciblées.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-2.jpg" alt="Aperçu du système en fonctionnement" width="800"/>
+</p>
+
+*Figure 2 : Vue d'ensemble du système en fonctionnement opérationnel avec affichage dynamique sur l'écran OLED et transmission des flux télémétriques vers le dashboard.*
+
 ---
 
 ## 🏗️ Architecture Globale du Système
@@ -38,12 +44,12 @@ graph TD
     end
 ```
 
-<!-- ESPACE SCHÉMA : SYNOPTIQUE GÉNÉRAL DU SYSTÈME -->
-> ### 📊 [ESPACE SCHÉMA - Diagramme Synoptique du Système]
-> *Insérez ici le diagramme bloc ou schéma fonctionnel de votre projet.*
+<!-- ESPACE SCHÉMA : SYNOPTIQUE DU PROJET -->
+> ### 📊 [ESPACE SCHÉMA - Diagramme Synoptique Détaillé]
+> *Vous pouvez insérer ici un schéma fonctionnel bloc complémentaire.*
 > 
 > ```markdown
-> ![Synoptique Général du Système](images/system_architecture_diagram.png)
+> ![Synoptique Général du Système](https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/system_architecture_diagram.png)
 > ```
 
 ---

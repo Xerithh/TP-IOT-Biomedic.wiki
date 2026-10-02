@@ -19,13 +19,11 @@ Ce guide technique est structuré selon les standards de documentation de réfé
 
 ## 📸 Aperçu Visuel du Prototype
 
-<!-- ESPACE PHOTO 1 : PHOTO GLOBALE DU PROTOTYPE EN FONCTIONNEMENT -->
-> ### 🖼️ [ESPACE PHOTO - Prototype en fonctionnement]
-> *Insérez ici une belle photo explicite du banc d'essai complet (Arduino Uno R4, capteurs, écran OLED et dashboard Node-RED actif).*
-> 
-> ```markdown
-> ![Prototype Global du Home-Trainer Connecté](images/prototype_global.jpg)
-> ```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-2.jpg" alt="Prototype Global du Home-Trainer Connecté en Fonctionnement" width="850"/>
+</p>
+
+*Figure 1 : Banc d'essai complet en fonctionnement réel — acquisition des constantes vitales sur Arduino Uno R4 WiFi et télémétrie en temps réel sur le tableau de bord Node-RED Dashboard.*
 
 ---
 
@@ -47,6 +45,6 @@ Le système est une station biomédicale embarquée double-mode conçue pour éq
 
 ## 🔗 Liens Rapides & Ressources du Dépôt
 
-* **Code Arduino Principal** : [`hometrainer_dino_final.ino`](../hometrainer_dino_final.ino)
-* **Flow Node-RED** : [`flows.json`](../flows.json)
+* **Code Arduino Principal** : [`hometrainer_dino_final.ino`](https://github.com/Xerithh/TP-IOT-Biomedic/blob/main/hometrainer_dino_final.ino)
+* **Flow Node-RED** : [`flows.json`](https://github.com/Xerithh/TP-IOT-Biomedic/blob/main/flows.json)
 * **Navigateur Wiki** : Utilisez le menu latéral `_Sidebar` pour naviguer entre les différentes sections détaillées.

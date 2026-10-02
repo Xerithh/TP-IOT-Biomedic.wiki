@@ -21,15 +21,17 @@ Pour concevoir et fabriquer ce prototype biomédical connecté, les composants �
 
 ---
 
-## 🔬 Description Détaillée des Circuits Clés
+## 🔬 Vue Rapprochée des Modules et Capteurs
 
-<!-- ESPACE PHOTO : VUE RAPPROCHÉE DES MODULES ET CAPTEURS -->
-> ### 🖼️ [ESPACE PHOTO - Modules et Capteurs Utilisés]
-> *Insérez ici une photo nette présentant les capteurs clés (MLX90614, capteur cardiaque, écran OLED et joystick).*
-> 
-> ```markdown
-> ![Modules et Capteurs du Banc d'Essai](images/components_overview.jpg)
-> ```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-1.jpg" alt="Vue d'ensemble des modules et capteurs" width="800"/>
+</p>
+
+*Figure 3 : Présentation détaillée des capteurs et modules d'interface — capteur IR sans contact MLX90614 (en haut à gauche), capteur optique de pouls avec LED témoin verte (en bas à gauche), joystick KY-023, buzzer, potentiomètre et afficheur OLED SSD1306.*
+
+---
+
+## 🔍 Description Détaillée des Circuits Clés
 
 ### 1. Capteur de Température Infrarouge sans contact (MLX90614)
 Le capteur MLX90614 intègre une thermopile infrarouge ainsi qu'un ASIC de traitement de signal (DSP). Il communique sur le bus **I2C** à l'adresse fixe `0x5A` en utilisant le protocole standard SMBus. Il délivre directement la température de l'objet ciblé ainsi que la température ambiante avec une résolution de 0.02°C.

@@ -6,13 +6,11 @@ Dans ce projet complet, nous concevons et développons une station biomédicale 
 
 ## 📸 1. Présentation Visuelle du Prototype
 
-<!-- ESPACE PHOTO : PHOTO DU PROTOTYPE EN FONCTIONNEMENT -->
-> ### 🖼️ [ESPACE PHOTO - Prototype en fonctionnement]
-> *Insérez ici une photo globale de votre banc de test opérationnel (Arduino, capteurs, écran OLED et dashboard Node-RED).*
-> 
-> ```markdown
-> ![Prototype Global du Home-Trainer Connecté](images/prototype_global.jpg)
-> ```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-2.jpg" alt="Banc d'essai du Home-Trainer Connecté" width="850"/>
+</p>
+
+*Figure 1 : Banc d'essai complet en fonctionnement opérationnel — télésurveillance cardiaque et thermique connectée à Node-RED.*
 
 ---
 
@@ -42,14 +40,6 @@ graph TD
         NODERED --> ALARMS[Gestionnaire d'Alertes Centralisé]
     end
 ```
-
-<!-- ESPACE SCHÉMA : SYNOPTIQUE DU PROJET -->
-> ### 📊 [ESPACE SCHÉMA - Diagramme Fonctionnel Général]
-> *Insérez ici le diagramme bloc de votre architecture globale.*
-> 
-> ```markdown
-> ![Diagramme Synoptique Général](images/system_architecture_diagram.png)
-> ```
 
 ### Fonctionnalités Clés :
 * **Double Mode d'Exploitation** : Mode Télésurveillance Médicale continue vs Mode Hors-ligne / Détente (Jeu Dino avec accélération et physique).
@@ -94,6 +84,12 @@ Pour la prise en main et la reproduction des différentes briques :
 | **Résistances de Protection** | **Résistances 220 Ω (1/4 W)** | 4 | Protection des branches LED |
 | **Câblage & Breadboard** | **Breadboard standard 830 points + Fils Jumpers** | 1 lot | Raccordement du banc de prototypage |
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-1.jpg" alt="Composants et Modules du Banc d'Essai" width="800"/>
+</p>
+
+*Figure 2 : Nomenclature visuelle des capteurs, actionneurs et périphériques raccordés.*
+
 ---
 
 ## 🔌 5. Schéma Électrique & Câblage (Circuit & Wiring)
@@ -115,21 +111,11 @@ Pour la prise en main et la reproduction des différentes briques :
 | **D11** | LED RGB | Rouge (+ 220Ω) | Sortie Numérique | Alarme cardiaque (tachycardie) |
 | **D12** | LED RGB | Bleu (+ 220Ω) | Sortie Numérique | Alarme thermique (hyperthermie) |
 
-<!-- ESPACE SCHÉMA : SCHÉMA ÉLECTRIQUE WOKWI / CIRKIT DESIGNER -->
-> ### ⚡ [ESPACE SCHÉMA - Schéma Électrique Simplifié]
-> *Insérez ici votre schéma de circuit réalisé avec [Wokwi.com](https://wokwi.com/) ou [Cirkit Designer](https://app.cirkitdesigner.com/project).*
-> 
-> ```markdown
-> ![Schéma de Câblage Électrique](images/schematic_circuit_wokwi.png)
-> ```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-3.jpg" alt="Câblage Réel sur Breadboard" width="800"/>
+</p>
 
-<!-- ESPACE PHOTO : PHOTO DU MONTAGE RÉEL -->
-> ### 🖼️ [ESPACE PHOTO - Montage Électronique Réel sur Platine]
-> *Insérez une photo en gros plan de la breadboard câblée.*
-> 
-> ```markdown
-> ![Montage Réel sur Breadboard](images/breadboard_wiring.jpg)
-> ```
+*Figure 3 : Câblage électronique réel sur breadboard avec protections et découplages.*
 
 ---
 
@@ -150,27 +136,11 @@ Pour la prise en main et la reproduction des différentes briques :
 | `gaelle-capteurs/source_cmd` | Node-RED -> Uno R4 | `"capteur"` / `"pot"` | Forçage de source à distance |
 | `gaelle-capteurs/led1` | Node-RED -> Uno R4 | `"on"` / `"off"` | Contrôle manuel de la LED verte |
 
-<!-- ESPACE PHOTO : CAPTURE DU FLOW NODE-RED -->
-> ### 📊 [ESPACE CAPTURE - Flow Node-RED]
-> *Insérez une capture d'écran de l'ensemble des nœuds du flow Node-RED.*
-> 
-> ```markdown
-> ![Flow Node-RED](images/nodered_flow.png)
-> ```
-
-<!-- ESPACE PHOTO : CAPTURE DU DASHBOARD NODE-RED -->
-> ### 💻 [ESPACE CAPTURE - Dashboard Web de Supervision]
-> *Insérez une capture d'écran du tableau de bord utilisateur (jauges, graphiques temporels et bannières).*
-> 
-> ```markdown
-> ![Dashboard Web Node-RED](images/nodered_dashboard.png)
-> ```
-
 ---
 
 ## 💻 7. Explications Clés du Code Source
 
-> Le code Arduino complet et prêt à l'emploi est disponible dans le fichier [`hometrainer_dino_final.ino`](../hometrainer_dino_final.ino).
+> Le code Arduino complet et prêt à l'emploi est disponible dans le fichier [`hometrainer_dino_final.ino`](https://github.com/Xerithh/TP-IOT-Biomedic/blob/main/hometrainer_dino_final.ino) et le flux Node-RED dans [`flows.json`](https://github.com/Xerithh/TP-IOT-Biomedic/blob/main/flows.json).
 
 ### 1. Cadencement Asynchrone Non-Bloquant (`millis()`)
 Aucune fonction `delay()` n'est utilisée dans le programme. Les tâches d'échantillonnage (20 ms), d'acquisition thermique (500 ms), de rafraîchissement d'affichage (33 ms / 500 ms) et de publication MQTT (1000 ms) sont gérées par des temporisateurs différentiels indépendants.

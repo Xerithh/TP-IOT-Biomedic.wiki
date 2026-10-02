@@ -31,24 +31,22 @@ Le flux Node-RED centralise le traitement de la télémétrie biomédicale et as
 3. **Moteur d'Alerte Médicale & Hystérésis** :
    * Comparaison en continu des valeurs reçues avec des curseurs réglables de seuils critiques.
    * Déclenchement instantané d'une **Bannière d'Alerte Santé** visuelle et émission d'ordres MQTT vers l'Arduino pour le retour haptique/sonore.
-4. **Fichier Source du Flow** : Le flux complet est versionné et disponible directement dans le dépôt sous le fichier [`flows.json`](../flows.json).
+4. **Fichier Source du Flow** : Le flux complet est versionné et disponible directement dans le dépôt sous le fichier [`flows.json`](https://github.com/Xerithh/TP-IOT-Biomedic/blob/main/flows.json).
 
 ---
 
-## 📸 Captures d'Écran du Flow et du Dashboard
+## 📸 Tableau de Bord et Flow en Fonctionnement
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-2.jpg" alt="Dashboard Node-RED en Fonctionnement" width="800"/>
+</p>
+
+*Figure 5 : Interface de télésurveillance active Node-RED Dashboard — affichage de la jauge BPM (181 bpm en zone haute), de la courbe d'évolution temporelle et du statut du mode Dino.*
 
 <!-- ESPACE PHOTO : SCREENSHOT DU FLOW NODE-RED -->
-> ### 📊 [ESPACE CAPTURE - Flow Node-RED]
-> *Insérez ici une capture d'écran nette de l'ensemble de votre flux de nœuds Node-RED.*
+> ### 📊 [ESPACE CAPTURE - Flow Node-RED Détaillé]
+> *Vous pouvez insérer ici une capture complémentaire de l'éditeur de flux Node-RED.*
 > 
 > ```markdown
-> ![Flow Node-RED de Traitement et d'Alertes](images/nodered_flow.png)
-> ```
-
-<!-- ESPACE PHOTO : SCREENSHOT DU DASHBOARD NODE-RED EN ACTION -->
-> ### 💻 [ESPACE CAPTURE - Dashboard Node-RED en Fonctionnement]
-> *Insérez ici une capture d'écran du tableau de bord utilisateur (Gauges, Courbes temps réel, Commandes et Bannières d'alerte).*
-> 
-> ```markdown
-> ![Dashboard Web de Télésurveillance](images/nodered_dashboard.png)
+> ![Flow Node-RED de Traitement et d'Alertes](https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/nodered_flow.png)
 > ```
