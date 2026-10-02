@@ -31,7 +31,7 @@ if (systemeActif) {
 
 ---
 
-## 🔀 2. Bascule Dynamique de Fréquence d'Horloge I2C (100 kHz <-> 400 kHz)
+## Bascule Dynamique de Fréquence d'Horloge I2C (100 kHz <-> 400 kHz)
 
 Le bus I2C est partagé entre deux composants aux contraintes opposées :
 1. Le capteur **MLX90614** utilise le protocole SMBus et tolère mal les fréquences supérieures à 100 kHz.
@@ -56,7 +56,7 @@ void dinoSortir() {
 
 ---
 
-## 🛡️ 3. Redondance des Alarmes & Algorithme de Repli de Secours (Failsafe)
+## Redondance des Alarmes & Algorithme de Repli de Secours (Failsafe)
 
 Le système garantit la sécurité du patient même en cas de rupture de communication Wi-Fi ou de défaillance du serveur Node-RED :
 * **Liaison MQTT active** : Les décisions d'alarme proviennent du poste médical distant (Node-RED).
@@ -75,7 +75,7 @@ bool seuilHyst(float valeur, float seuil, float hyst, bool &etat) {
 
 ---
 
-## 🎵 4. Moteur Audio Non-Bloquant & Entrelacement des Alertes
+## Moteur Audio Non-Bloquant & Entrelacement des Alertes
 
 Pour diffuser des mélodies d'alerte identifiables sans bloquer le microcontrôleur, le générateur sonore implémente une machine d'états temporelle :
 * Si **seule l'alarme cardiaque** est active : interprétation cadencée de la partition de Mozart (*Une petite musique de nuit* KV 525).
