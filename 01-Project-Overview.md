@@ -67,7 +67,7 @@ graph TD
 
 ---
 
-##Images
+##Images de notre interface via l'écran
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-6.jpg" alt="Aperçu du système en fonctionnement" width="800"/>
@@ -88,6 +88,7 @@ graph TD
 <p align="center">
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-10.jpg" alt="Aperçu du système en fonctionnement" width="800"/>
 </p>
+
 ---
 
 ## Liens et Prérequis Utiles
