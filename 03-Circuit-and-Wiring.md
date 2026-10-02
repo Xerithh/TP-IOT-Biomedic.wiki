@@ -29,7 +29,7 @@ Cette section documente le plan d'interconnexion complet entre l'Arduino Uno R4 
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-3.jpg" alt="Montage Réel sur Breadboard" width="800"/>
 </p>
 
-*Figure 4 : Montage électronique complet sur breadboard — visualisation des bus d'alimentation, résistances de protection 220 Ω, LED RGB, switch d'inversion et raccordements vers l'Arduino Uno R4 WiFi.*
+*Figure 4 : Montage électronique complet sur breadboard*
 
 ---
 
@@ -38,6 +38,8 @@ Cette section documente le plan d'interconnexion complet entre l'Arduino Uno R4 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-3.png" alt="Montage Réel sur Breadboard" width="800"/>
 </p>
+
+*Figure 3 : Montage électronique complet — visualisation via TinkerCad*
 
 ---
 
