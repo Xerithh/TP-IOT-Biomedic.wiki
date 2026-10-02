@@ -17,7 +17,7 @@ Ce projet propose une solution associant :
 
 ---
 
-## 🏗️ Architecture Globale du Système
+## Architecture Globale du Système
 
 Le système s'articule autour de trois couches interconnectées :
 
@@ -44,17 +44,7 @@ graph TD
     end
 ```
 
-<!-- ESPACE SCHÉMA : SYNOPTIQUE DU PROJET -->
-> ### 📊 [ESPACE SCHÉMA - Diagramme Synoptique Détaillé]
-> *Vous pouvez insérer ici un schéma fonctionnel bloc complémentaire.*
-> 
-> ```markdown
-> ![Synoptique Général du Système](https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/system_architecture_diagram.png)
-> ```
-
----
-
-## 🔄 Modes de Fonctionnement
+## Modes de Fonctionnement
 
 ### 1. Mode Télésurveillance Médicale (Interrupteur sur ON)
 * **Mesures Physiologiques** : 
@@ -77,7 +67,7 @@ graph TD
 
 ---
 
-## 📚 Liens et Prérequis Utiles
+## Liens et Prérequis Utiles
 
 Pour reproduire ou étendre ce projet, consultez les ressources documentaires suivantes :
 * [Tutoriel Random Nerd Tutorials - ESP32 / Arduino MQTT](https://randomnerdtutorials.com/esp32-mqtt-publish-subscribe-arduino-ide/)
