@@ -1,8 +1,8 @@
-# 2. Composants et Matériel Requis (Parts Required)
+# 2. Composants et Matériel Requis
 
 Pour concevoir et fabriquer ce prototype biomédical connecté, les composants électroniques et capteurs suivants sont nécessaires :
 
-## 🧰 Nomenclature des Composants (Bill of Materials)
+## Nomenclature des Composants
 
 | Composant / Module | Référence & Spécifications | Quantité | Rôle dans le Système |
 | :--- | :--- | :---: | :--- |
@@ -21,25 +21,10 @@ Pour concevoir et fabriquer ce prototype biomédical connecté, les composants �
 
 ---
 
-## 🔬 Vue Rapprochée des Modules et Capteurs
+## Vue Rapprochée des Modules et Capteurs
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-1.jpg" alt="Vue d'ensemble des modules et capteurs" width="800"/>
 </p>
 
 *Figure 3 : Présentation détaillée des capteurs et modules d'interface — capteur IR sans contact MLX90614 (en haut à gauche), capteur optique de pouls avec LED témoin verte (en haut à gauche), joystick KY-023, buzzer, potentiomètre et afficheur OLED SSD1306.*
-
----
-
-## 🔍 Description Détaillée des Circuits Clés
-
-### 1. Capteur de Température Infrarouge sans contact (MLX90614)
-Le capteur MLX90614 intègre une thermopile infrarouge ainsi qu'un ASIC de traitement de signal (DSP). Il communique sur le bus **I2C** à l'adresse fixe `0x5A` en utilisant le protocole standard SMBus. Il délivre directement la température de l'objet ciblé ainsi que la température ambiante avec une résolution de 0.02°C.
-
-### 2. Capteur Cardiaque Optique (Photopléthysmographie)
-Le capteur repose sur l'émission d'une lumière verte réfléchie ou transmise à travers les capillaires sanguins du doigt. Les micro-variations d'absorption lumineuse liées à chaque battement cardiaque génèrent un signal analogique filtré puis converti par l'algorithme `DFRobot_Heartrate` en fréquence instantanée.
-
-### 3. Écran OLED SSD1306 128x64 I2C
-Cet afficheur miniature offre un contraste élevé et une excellente lisibilité. Grâce à la bibliothèque graphique optimisée `U8g2`, l'affichage fonctionne en double buffering local sans scintillement et supporte une cadence d'horloge I2C dynamique :
-* **100 kHz** en mode Santé (pour cohabiter harmonieusement avec le MLX90614 sur le bus partagé).
-* **400 kHz Fast-Mode** en mode Dino (pour garantir une animation fluide à ~30-60 FPS).
