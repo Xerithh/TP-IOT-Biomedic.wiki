@@ -35,13 +35,9 @@ Cette section documente le plan d'interconnexion complet entre l'Arduino Uno R4 
 
 ## Schéma Électrique Simplifié
 
-<!-- ESPACE SCHÉMA : SCHÉMA ÉLECTRIQUE WOKWI / CIRKIT DESIGNER -->
-> ### ⚡ [ESPACE SCHÉMA - Schéma de Câblage Électrique]
-> *Générez votre schéma interactif sous [Wokwi.com](https://wokwi.com/) ou [Cirkit Designer](https://app.cirkitdesigner.com/project) et insérez l'export ci-dessous.*
-> 
-> ```markdown
-> ![Schéma de Câblage Réalisé sous Wokwi / Cirkit Designer](https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/schematic_circuit_wokwi.png)
-> ```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-3.png" alt="Montage Réel sur Breadboard" width="800"/>
+</p>
 
 ---
 
