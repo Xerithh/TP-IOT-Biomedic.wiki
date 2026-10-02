@@ -1,12 +1,9 @@
-# 🚴 Prototype Biomédical Connecté pour Home-Trainer & Télémédecine (Arduino Uno R4 WiFi + Node-RED + MQTT)
+# Prototype Biomédical Connecté pour Home-Trainer (Arduino Uno R4 WiFi + Node-RED + MQTT)
 
 Bienvenue sur le Wiki officiel du projet **IoT Biomédical - Home-Trainer Connecté**. Ce projet a été développé dans le cadre du cursus Ingénieur ISIS (Informatique et Systèmes d'Information pour la Santé).
-
-Ce guide technique est structuré selon les standards de documentation de référence (style *Random Nerd Tutorials*), fournissant une vue exhaustive de l'architecture matérielle, logicielle, réseau et des interfaces de télésurveillance.
-
 ---
 
-## 📑 Sommaire du Wiki
+## Sommaire du Wiki
 
 1. [Aperçu du Projet (Project Overview)](01-Project-Overview)
 2. [Composants et Matériel Requis (Parts Required)](02-Parts-and-Hardware)
@@ -17,7 +14,7 @@ Ce guide technique est structuré selon les standards de documentation de réfé
 
 ---
 
-## 📸 Aperçu Visuel du Prototype
+## Aperçu Visuel du Prototype
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-2.jpg" alt="Prototype Global du Home-Trainer Connecté en Fonctionnement" width="850"/>
@@ -27,9 +24,9 @@ Ce guide technique est structuré selon les standards de documentation de réfé
 
 ---
 
-## 💡 En Bref : Ce que fait le prototype
+## En Bref : Ce que fait le prototype
 
-Le système est une station biomédicale embarquée double-mode conçue pour équiper un home-trainer de rééducation cardiaque ou d'entraînement sportif :
+Le système est une station biomédicale embarquée conçue pour équiper un home-trainer :
 
 * **Mode Santé / Télésurveillance Active** :
   * Mesure continue de la **fréquence cardiaque (BPM)** via un capteur optique DFRobot ou par **simulation potentiométrique** (ajustable en temps réel).
