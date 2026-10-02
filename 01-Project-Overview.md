@@ -1,19 +1,19 @@
-# 1. Aperçu Général du Projet (Project Overview)
+# 1. Aperçu Général du Projet
 
-## 🎯 Objectifs et Contexte Biomédical
+## Objectifs et Contexte Biomédical
 
-Lors d'un entraînement sur home-trainer ou d'une séance de réadaptation cardiorespiratoire (post-infarctus, insuffisance cardiaque ou réhabilitation respiratoire), la surveillance en continu des constantes physiologiques est indispensable pour prévenir tout surmenage ou accident ischémique.
+Lors d'un entraînement sur home-trainer ou d'une séance de réadaptation cardiorespiratoire, la surveillance des constantes physiologiques est indispensable pour prévenir tout surmenage ou accident.
 
-Ce projet propose une solution **IoT intégrée de bout en bout** associant :
-1. Une station embarquée basée sur un microcontrôleur **Arduino Uno R4 WiFi** dotée de capteurs biomédicaux et d'organes IHM (Interface Homme-Machine).
-2. Une passerelle de télémétrie s'appuyant sur le protocole de messagerie léger **MQTT**.
-3. Une plateforme de centralisation et de supervision **Node-RED Dashboard 2.0** permettant au praticien de suivre l'effort, d'ajuster les seuils de tolérance et de déclencher des alertes ciblées.
+Ce projet propose une solution associant :
+1. Une station embarquée basée sur un microcontrôleur **Arduino Uno R4 WiFi** (Interface Homme-Machine).
+2. Une passerelle s'appuyant sur le protocole **MQTT**.
+3. Une plateforme de centralisation et de supervision **Node-RED Dashboard 2.0** permettant au praticien de suivre l'effort, d'ajuster les seuils de tolérance et de déclencher des alertes.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-2.jpg" alt="Aperçu du système en fonctionnement" width="800"/>
 </p>
 
-*Figure 2 : Vue d'ensemble du système en fonctionnement opérationnel avec affichage dynamique sur l'écran OLED et transmission des flux télémétriques vers le dashboard.*
+*Figure 2 : Vue d'ensemble du système en fonctionnement avec affichage dynamique sur l'écran OLED et transmission des flux télémétriques vers le dashboard.*
 
 ---
 
