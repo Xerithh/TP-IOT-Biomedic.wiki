@@ -26,8 +26,6 @@ La communication bidirectionnelle entre la station embarquée Arduino et le post
 Le flux Node-RED centralise le traitement de la télémétrie biomédicale et assure les fonctions suivantes :
 1. **Acquisition & Parsing** : Réception asynchrone des flux MQTT et conversion numérique automatique des métriques.
 2. **Supervision Graphique** :
-   * Jauges dynamiques avec secteurs colorés de sécurité (vert), vigilance (orange) et critique (rouge).
-   * Graphiques temporels glissants pour analyser l'évolution du rythme cardiaque et de la température lors de l'effort.
 3. **Moteur d'Alerte Médicale & Hystérésis** :
    * Comparaison en continu des valeurs reçues avec des curseurs réglables de seuils critiques.
    * Déclenchement instantané d'une **Bannière d'Alerte Santé** visuelle et émission d'ordres MQTT vers l'Arduino pour le retour haptique/sonore.
