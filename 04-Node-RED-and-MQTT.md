@@ -36,7 +36,7 @@ Le flux Node-RED centralise le traitement de la télémétrie biomédicale et as
 ## Tableau de Bord et Flow en Fonctionnement
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-2.jpg" alt="Dashboard Node-RED en Fonctionnement" width="800"/>
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-4.png" alt="Dashboard Node-RED en Fonctionnement" width="800"/>
 </p>
 
 *Figure 5 : Interface de télésurveillance active Node-RED Dashboard — affichage de la jauge BPM (181 bpm en zone haute), de la courbe d'évolution temporelle et du statut du mode Dino.*
