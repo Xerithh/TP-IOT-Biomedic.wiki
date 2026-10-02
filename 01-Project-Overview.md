@@ -67,6 +67,29 @@ graph TD
 
 ---
 
+##Images
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-6.jpg" alt="Aperçu du système en fonctionnement" width="800"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-7.jpg" alt="Aperçu du système en fonctionnement" width="800"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-8.jpg" alt="Aperçu du système en fonctionnement" width="800"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-9.jpg" alt="Aperçu du système en fonctionnement" width="800"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-10.jpg" alt="Aperçu du système en fonctionnement" width="800"/>
+</p>
+---
+
 ## Liens et Prérequis Utiles
 
 Pour reproduire ou étendre ce projet, consultez les ressources documentaires suivantes :
