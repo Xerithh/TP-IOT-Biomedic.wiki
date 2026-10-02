@@ -4,7 +4,7 @@ La communication bidirectionnelle entre la station embarquée Arduino et le post
 
 ---
 
-## 📡 Matrice des Topics MQTT
+## Matrice des Topics MQTT
 
 | Topic MQTT | Direction | Format du Payload | Fréquence / Événement | Description Fonctionnelle |
 | :--- | :---: | :--- | :--- | :--- |
@@ -21,7 +21,7 @@ La communication bidirectionnelle entre la station embarquée Arduino et le post
 
 ---
 
-## 🖥️ Description du Flow Node-RED
+## Description du Flow Node-RED
 
 Le flux Node-RED centralise le traitement de la télémétrie biomédicale et assure les fonctions suivantes :
 1. **Acquisition & Parsing** : Réception asynchrone des flux MQTT et conversion numérique automatique des métriques.
@@ -35,18 +35,10 @@ Le flux Node-RED centralise le traitement de la télémétrie biomédicale et as
 
 ---
 
-## 📸 Tableau de Bord et Flow en Fonctionnement
+## Tableau de Bord et Flow en Fonctionnement
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-2.jpg" alt="Dashboard Node-RED en Fonctionnement" width="800"/>
 </p>
 
 *Figure 5 : Interface de télésurveillance active Node-RED Dashboard — affichage de la jauge BPM (181 bpm en zone haute), de la courbe d'évolution temporelle et du statut du mode Dino.*
-
-<!-- ESPACE PHOTO : SCREENSHOT DU FLOW NODE-RED -->
-> ### 📊 [ESPACE CAPTURE - Flow Node-RED Détaillé]
-> *Vous pouvez insérer ici une capture complémentaire de l'éditeur de flux Node-RED.*
-> 
-> ```markdown
-> ![Flow Node-RED de Traitement et d'Alertes](https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/nodered_flow.png)
-> ```
