@@ -27,7 +27,7 @@ Pour concevoir et fabriquer ce prototype biomédical connecté, les composants �
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-1.jpg" alt="Vue d'ensemble des modules et capteurs" width="800"/>
 </p>
 
-*Figure 3 : Présentation détaillée des capteurs et modules d'interface — capteur IR sans contact MLX90614 (en haut à gauche), capteur optique de pouls avec LED témoin verte (en bas à gauche), joystick KY-023, buzzer, potentiomètre et afficheur OLED SSD1306.*
+*Figure 3 : Présentation détaillée des capteurs et modules d'interface — capteur IR sans contact MLX90614 (en haut à gauche), capteur optique de pouls avec LED témoin verte (en haut à gauche), joystick KY-023, buzzer, potentiomètre et afficheur OLED SSD1306.*
 
 ---
 
