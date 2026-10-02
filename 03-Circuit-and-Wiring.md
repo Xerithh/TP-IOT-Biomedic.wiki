@@ -40,5 +40,3 @@ Cette section documente le plan d'interconnexion complet entre l'Arduino Uno R4 
 </p>
 
 *Figure 3 : Montage électronique complet — visualisation via TinkerCad*
-
----
