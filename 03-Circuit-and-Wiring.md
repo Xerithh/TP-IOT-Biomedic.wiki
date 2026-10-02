@@ -2,7 +2,7 @@
 
 Cette section documente le plan d'interconnexion complet entre l'Arduino Uno R4 WiFi et l'ensemble des périphériques d'acquisition et d'actionnement.
 
-## 🔌 Tableau de Câblage des Broches (Pinout Mapping)
+## Tableau de Câblage des Broches (Pinout Mapping)
 
 | Broche Arduino Uno R4 | Composant Associé | Broche Composant | Type de Signal | Description Fonctionnelle |
 | :--- | :--- | :--- | :--- | :--- |
@@ -23,7 +23,7 @@ Cette section documente le plan d'interconnexion complet entre l'Arduino Uno R4 
 
 ---
 
-## 📸 Montage Réel sur Platine d'Essai (Breadboard)
+## Montage Réel sur Platine d'Essai (Breadboard)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Xerithh/TP-IOT-Biomedic/main/images/Projet-3.jpg" alt="Montage Réel sur Breadboard" width="800"/>
@@ -33,7 +33,7 @@ Cette section documente le plan d'interconnexion complet entre l'Arduino Uno R4 
 
 ---
 
-## 📐 Schéma Électrique Simplifié
+## Schéma Électrique Simplifié
 
 <!-- ESPACE SCHÉMA : SCHÉMA ÉLECTRIQUE WOKWI / CIRKIT DESIGNER -->
 > ### ⚡ [ESPACE SCHÉMA - Schéma de Câblage Électrique]
@@ -45,7 +45,7 @@ Cette section documente le plan d'interconnexion complet entre l'Arduino Uno R4 
 
 ---
 
-## ⚠️ Précautions et Recommandations de Câblage
+## Précautions et Recommandations de Câblage
 
 1. **Partage du Bus I2C** :
    * L'écran OLED SSD1306 et le capteur Melexis MLX90614 partagent les mêmes lignes `SDA` et `SCL`.
