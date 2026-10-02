@@ -1,25 +1,22 @@
 # 6. Analyse Critique et Perspectives d'Amélioration (Critique & Improvements)
-
-Toute démarche d'ingénierie biomédicale rigoureuse requiert une analyse critique des performances du prototype, de ses limites opérationnelles et des axes de valorisation future.
-
 ---
 
-## 🔍 Analyse Critique du Système Actuel
+## Analyse Critique du Système Actuel
 
 ### 1. Limites Physiologiques et Capteurs
-* **Artefacts de Mouvement sur le Capteur PPG** : Lors d'un pédalage intense sur home-trainer, les secousses mécaniques et la sudation au bout du doigt perturbent le couplage optique de la photopléthysmographie, provoquant des faux pics ou des pertes transitoires de signal.
-* **Mesure Thermique Infrarouge Cutanée** : Le capteur MLX90614 mesure la température de surface de la peau (front ou poignet). Or, lors d'un effort physique, la vasodilatation cutanée et l'évaporation de la sueur induisent un écart thermique significatif par rapport à la température centrale (core temperature). Un recalibrage ou algorithme de compensation dynamique est nécessaire.
+* **Artefacts de Mouvement sur le Capteur PPG** : Lors d'un pédalage sur home-trainer, les secousses mécaniques et la sudation au bout du doigt perturbent le couplage optique, provoquant des faux pics ou des pertes transitoires de signal.
+* **Mesure Thermique Infrarouge Cutanée** : Le capteur MLX90614 mesure la température de surface de la peau (front ou poignet). Or, lors d'un effort physique, la vasodilatation cutanée et l'évaporation de la sueur induisent un écart thermique par rapport à la température centrale. Un recalibrage ou algorithme de compensation dynamique est nécessaire.
 
 ### 2. Choix d'Architecture Matérielle
 * **Bus I2C Unique Partagé** : La cohabitation du MLX90614 (SMBus standard) et de l'écran SSD1306 a nécessité une astuce logicielle de commutation de fréquence (100 kHz / 400 kHz). L'utilisation d'un second bus I2C matériel (disponible sur certains microcontrôleurs) aurait isolé les flux et évité tout compromis.
-* **Ordonnancement Coopératif vs RTOS** : Bien que l'architecture à base de `millis()` soit légère et efficace, l'utilisation d'un système d'exploitation temps réel tel que **FreeRTOS** aurait permis de découpler formellement les priorités (tâche d'acquisition critique prioritaire sur le rendu graphique).
+* **Ordonnancement Coopératif vs RTOS** : Bien que l'architecture à base de `millis()` soit légère et efficace, l'utilisation d'un système d'exploitation temps réel tel que **FreeRTOS** aurait permis de découpler les priorités.
 
 ### 3. Sécurité et Réseau
 * **Broker MQTT Public Non Chiffré** : L'utilisation de `broker.emqx.io:1883` en clair sans authentification forte ni chiffrement TLS expose les données physiologiques du patient à des risques d'interception ou d'injection.
 
 ---
 
-## 🚀 Perspectives d'Amélioration et Défis Futurs
+## Perspectives d'Amélioration et Défis Futurs
 
 ```mermaid
 graph LR
