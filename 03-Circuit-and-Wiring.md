@@ -42,14 +42,3 @@ Cette section documente le plan d'interconnexion complet entre l'Arduino Uno R4 
 *Figure 3 : Montage électronique complet — visualisation via TinkerCad*
 
 ---
-
-## Précautions et Recommandations de Câblage
-
-1. **Partage du Bus I2C** :
-   * L'écran OLED SSD1306 et le capteur Melexis MLX90614 partagent les mêmes lignes `SDA` et `SCL`.
-   * Veillez à ce que les résistances de pull-up intégrées aux modules soient bien alimentées en 5V ou 3.3V stable.
-2. **Entrée D2 avec Résistance de Tirage Interne (`INPUT_PULLUP`)** :
-   * L'interrupteur est raccordé entre la broche `D2` et le `GND`. 
-   * Lorsque l'interrupteur est fermé, `D2` lit un niveau logique `LOW` (Mode Santé Actif). Lorsqu'il est ouvert, la résistance de rappel interne tire le signal à `HIGH` (Mode Dino Hors-ligne).
-3. **Protection des Sorties Numériques** :
-   * N'omettez jamais les résistances de limitation de 220 Ω en série sur les anodes des LED pour éviter toute surintensité dommageable pour le microcontrôleur.
